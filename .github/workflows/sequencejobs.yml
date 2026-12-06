@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: downloadcode
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
       - name: debug_list
         run: find . -iname "index*.html"
   ValidateHtml:
@@ -13,11 +13,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: downloadcode
+        uses: actions/checkout@v4
+      - name: validate_html
         run: test -f ./Apps1/Index1.html
   ValidateJs:
-    needs: [ValidateHtml,sequencejobs]
+    needs: [ValidateHtml]
     runs-on: ubuntu-latest
     steps:
       - name: downloadcode
+        uses: actions/checkout@v4
+      - name: validate_js
         run: test -f ./Apps1/validate.js
-    
