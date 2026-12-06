@@ -1,0 +1,21 @@
+name: Sequenceworkflow
+on: workflow_dispatch
+jobs:
+  sequencejobs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: downloadcode
+        uses: actions/checkout@v4
+  ValidateHtml:
+    needs: [sequencejobs]
+    runs-on: ubuntu-latest
+    steps:
+      - name: downloadcode
+        run: test -f Apps1/Index1.html
+  ValidateJs:
+    needs: [ValidateHtml,sequencejobs]
+    runs-on: ubuntu-latest
+    steps:
+      - name: downloadcode
+        run: test -f Apps1/validate.js
+    
