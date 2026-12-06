@@ -9,7 +9,7 @@ jobs:
             - name: first_step
               uses: actions/checkout@v7
             - name: validatefile
-              run: test -f index.html
+              run: test -F index.html
             - name: Success_result
               run: echo "file is correect"
               
