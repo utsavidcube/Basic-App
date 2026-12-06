@@ -13,11 +13,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: downloadcode
-        run: test -f Apps1/Index1.html
+        run: test -f ./Apps1/Index1.html
   ValidateJs:
     needs: [ValidateHtml,sequencejobs]
     runs-on: ubuntu-latest
     steps:
       - name: downloadcode
-        run: test -f Apps1/validate.js
+        run: test -f ./Apps1/validate.js
     
