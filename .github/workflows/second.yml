@@ -1,0 +1,17 @@
+name: flowpush
+on: push
+jobs:
+  secondJob: #job name
+    runs-on: ubuntu-latest #system on which it will run
+    steps:
+      - name: welcome
+        run: echo "code flow"
+  ThirdJob: #job name
+    runs-on: ubuntu-latest
+    steps:
+      - name: welcome
+        run: echo "code flow"
+      
+      
+          
+  
