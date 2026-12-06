@@ -1,0 +1,11 @@
+name: First flow
+on: workflow_dispatch
+
+jobs: 
+  firstjob:
+    runs-on: ubuntu-latest
+    steps:
+      - name: hello action
+        run: echo "its first line"
+        
+  
